@@ -2,8 +2,5 @@
 	border: 15px solid blue;
 	padding: 50px ;
 	margin:20px;
-}
-#inner{
-	width:300px;
-	background-color:lightblue
-}
+	background-color:lightblue;
+	widht:300px;
